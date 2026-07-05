@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Trader",
+  "description": "High-fidelity, real-time AI-powered cryptocurrency and forex trading terminal featuring live charts, interactive indicators, technical signals feed, portfolio trackers, and functional transaction simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
